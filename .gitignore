@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+!.run/
+repo_maintenance.sh
+reset_github_history.sh
