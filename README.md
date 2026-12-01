@@ -213,6 +213,7 @@ See [docs/M13_MULTI_SCENE_PROJECT_SCORE_CUES.md](docs/M13_MULTI_SCENE_PROJECT_SC
 M14 currently implements dissolve/cut and object-aware morphing with generator-level path deformation, authored anchors and pair/split/merge correspondence for the supported line/edge families. Raster-only generators retain the transform/material fallback. Topology-aware raster contour extraction, assembly, erosion, mask reveal, displacement and temporal echo remain future effects.
 
 See [docs/M14_RENDERER_SCENE_PAIR_CROSSFADE.md](docs/M14_RENDERER_SCENE_PAIR_CROSSFADE.md).
+
 ## Canvas and performance
 
 - Project coordinate system: **1920 × 1440** (4:3).

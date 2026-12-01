@@ -181,7 +181,7 @@ The existing analyzer calculates a large descriptor set for each enabled source.
 
 These are proposed analysis rates, not measured performance results.
 
-The most important missing feature is *persistent temporal understanding*.
+The most important missing feature is _persistent temporal understanding_.
 
 For example, the visual system should recognise:
 
@@ -695,6 +695,7 @@ I would divide the evolution into seven milestones, keeping the existing applica
    - Project save/load.
 
    Acceptance: your complete 50-track project loads, plays and remains synchronised.
+
 2. **M2 — GPU Rendering Core**
    - OpenGL renderer.
    - GLSL shader pipeline.
@@ -704,6 +705,7 @@ I would divide the evolution into seven milestones, keeping the existing applica
    - Adaptive preview resolution.
 
    Acceptance: visual rendering no longer depends on the Pillow compositor for interactive operation.
+
 3. **M3 — Visual Instrument Library**
    - Oscillatory systems.
    - Recursive systems.
@@ -713,6 +715,7 @@ I would divide the evolution into seven milestones, keeping the existing applica
    - Individual instrument presets.
 
    Acceptance: several visually distinct instruments can run together with independent state.
+
 4. **M4 — Composition Director**
    - Compositional roles.
    - Composition states.
@@ -722,6 +725,7 @@ I would divide the evolution into seven milestones, keeping the existing applica
    - Reproducible random seeds.
 
    Acceptance: compositions develop over time instead of only changing parameters.
+
 5. **M5 — Modulation and Temporal Analysis**
    - Visual modulation matrix.
    - Event routing.
@@ -731,6 +735,7 @@ I would divide the evolution into seven milestones, keeping the existing applica
    - Automation and cue points.
 
    Acceptance: the same instrument can respond differently to multiple independent musical sources.
+
 6. **M6 — Advanced Performance Environment**
    - Live overrides.
    - Visual scene transitions.
@@ -740,6 +745,7 @@ I would divide the evolution into seven milestones, keeping the existing applica
    - Director intensity controls.
 
    Acceptance: the system can operate as a live audiovisual instrument.
+
 7. **M7 — Offline MV Production**
    - Timeline-based composition.
    - Deterministic frame rendering.

@@ -71,11 +71,11 @@ The words **MUST**, **MUST NOT**, **SHOULD**, **SHOULD NOT**, and **MAY** descri
 
 These categories overlap, but they are not identical.
 
-| System | Primary behaviour | Typical limitation |
-| --- | --- | --- |
-| Audio visualizer | Displays measured or inferred audio features | Often has no memory of musical form or visual identity |
-| VJ playback system | Selects, layers, mixes, and manipulates prepared media | May not understand the structure of the music or the media's internal motifs |
-| Generative visual system | Creates images or motion procedurally | May generate activity without a meaningful visual composition |
+| System                        | Primary behaviour                                                                 | Typical limitation                                                              |
+| ----------------------------- | --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------- |
+| Audio visualizer              | Displays measured or inferred audio features                                      | Often has no memory of musical form or visual identity                          |
+| VJ playback system            | Selects, layers, mixes, and manipulates prepared media                            | May not understand the structure of the music or the media's internal motifs    |
+| Generative visual system      | Creates images or motion procedurally                                             | May generate activity without a meaningful visual composition                   |
 | Music-aware visual instrument | Interprets musical structure, composes visual material, and supports live control | Requires a coherent model, a reliable timing architecture, and a visual grammar |
 
 The goal of this volume is the fourth category. It can include the first three as modes or subsystems, but must not be limited to them.
@@ -195,18 +195,18 @@ The visual system should reuse the conceptual work already established. It must 
 
 ## 10. Companion-volume map
 
-| Existing volume | Relevant concepts to reuse | How they apply to visuals |
-| --- | --- | --- |
-| [**1. IDM Field Guide for Composers, Producers, and Programmers**](<IDM_Field_Guide_for_Composers_Producers_and_Programmers(1).md>) | IDM as dance-music materials treated as exploratory composition; pulse, meter, breakbeat, repetition, phase, mathematical systems, listening | Establish the musical vocabulary that visual scenes interpret. See Parts I–V and the mathematics/programmer sections. |
-| [**2. Advanced Composition and Generative Systems**](<IDM_Advanced_Composition_and_Generation_Appendix(1).md>) | Listener expectation, auditory grouping, phrase syntax, long-form time, generative composition, complete work development | Build visual expectation, phrase behaviour, long-range visual form, and a complete concert arc. See Parts I–V and VII–VIII. |
-| [**3. IDM Composition Atlas**](<IDM_Composition_Atlas_Patterns_Phrases_and_Track_Structures(1).md>) | 24 rhythmic pattern families, 12 pattern relationships, motif families, phrase functions, 18 track-form models, transition design | Derive visual pattern families, motif transformations, visual phrases, section functions, and scene transitions. See Parts II–V and VII–IX. |
-| [**4. IDM Sound Design Manual**](<IDM_Sound_Design_Synthesis_and_Hybrid_Sound_Architecture(1).md>) | Sound objects, micro-/instrument-/track identity, hybrid structures, spectral and temporal behaviour, effects as transformations | Treat visual elements as designed objects with identity, excitation, envelope, material, motion, space, and transformability. See Parts I, V, VI, and IX. |
-| [**5. Generative Instrument: Philosophy, Principles & Design Constitution**](<IDM_Generative_Instrument_Philosophy_Principles_and_Design_Constitution(1).md>) | Artistic intent, decision hierarchy, accepted material, constraints, mutation contracts, human agency, reproducibility | Govern visual generation, preservation, bounded mutation, candidate selection, and performer control. See Parts II, IV–VII, X–XII. |
-| [**6. Musical Ontology, Representation & Composition Data Architecture**](<Musical_Ontology_Representation_and_Composition_Data_Architecture(1).md>) | Canonical entities, graph relationships, stable IDs, exact time, provenance, schema versioning, contracts | Reuse musical IDs and time semantics; add visual entities as a linked graph, not a duplicate musical model. See Parts II–V, VII–XII. |
-| [**7. Generative Intelligence, Algorithms & Decision-Making**](<Generative_Intelligence_Algorithms_and_Decision_Making(1).md>) | Hierarchical planning, algorithm families, candidate generation, selection, uncertainty, mutation, adaptive directors | Build visual planners, candidate scenes, procedural generators, state machines, and selection/evaluation systems. See Parts II–XII and XV–XVIII. |
-| [**8. Perceptual Orchestration, Attention & Musical Scene Architecture**](<IDM_Perceptual_Orchestration_Attention_and_Musical_Scene_Architecture(1).md>) | Auditory object, figure/ground, salience, attention, density, masking, scene state, spatial organisation | Translate the listener-centred model into visual attention, visual grouping, density, scene depth, and cross-modal focus. See Parts II–XIV. |
-| [**9. Audio Engine, Rendering, Routing & Reproducible Production**](<IDM_Audio_Engine_Rendering_Routing_and_Reproducible_Production(1).md>) | Real-time execution, event scheduling, clock domains, graph execution, latency, preview, render manifests, performance and recovery | Apply the same engineering discipline to visual event scheduling, rendering, output routing, frame budgets, state snapshots, and show manifests. See Parts I–V, IX–XIV, and XVIII–XX. |
-| [**10. Creative Interaction, Composer Agency & Generative UX**](<Creative_Interaction_Composer_Agency_and_Generative_UX(1).md>) | Semantic controls, live mode, bounded delegation, undo/history, local editing, audition, explanation, accessibility | Design the visual workspace, performer controls, cue browsing, scene audition, variation browser, and safe override model. See Parts III–XVI and XVIII–XXII. |
+| Existing volume                                                                                                                                               | Relevant concepts to reuse                                                                                                                   | How they apply to visuals                                                                                                                                                             |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [**1. IDM Field Guide for Composers, Producers, and Programmers**](<IDM_Field_Guide_for_Composers_Producers_and_Programmers(1).md>)                           | IDM as dance-music materials treated as exploratory composition; pulse, meter, breakbeat, repetition, phase, mathematical systems, listening | Establish the musical vocabulary that visual scenes interpret. See Parts I–V and the mathematics/programmer sections.                                                                 |
+| [**2. Advanced Composition and Generative Systems**](<IDM_Advanced_Composition_and_Generation_Appendix(1).md>)                                                | Listener expectation, auditory grouping, phrase syntax, long-form time, generative composition, complete work development                    | Build visual expectation, phrase behaviour, long-range visual form, and a complete concert arc. See Parts I–V and VII–VIII.                                                           |
+| [**3. IDM Composition Atlas**](<IDM_Composition_Atlas_Patterns_Phrases_and_Track_Structures(1).md>)                                                           | 24 rhythmic pattern families, 12 pattern relationships, motif families, phrase functions, 18 track-form models, transition design            | Derive visual pattern families, motif transformations, visual phrases, section functions, and scene transitions. See Parts II–V and VII–IX.                                           |
+| [**4. IDM Sound Design Manual**](<IDM_Sound_Design_Synthesis_and_Hybrid_Sound_Architecture(1).md>)                                                            | Sound objects, micro-/instrument-/track identity, hybrid structures, spectral and temporal behaviour, effects as transformations             | Treat visual elements as designed objects with identity, excitation, envelope, material, motion, space, and transformability. See Parts I, V, VI, and IX.                             |
+| [**5. Generative Instrument: Philosophy, Principles & Design Constitution**](<IDM_Generative_Instrument_Philosophy_Principles_and_Design_Constitution(1).md>) | Artistic intent, decision hierarchy, accepted material, constraints, mutation contracts, human agency, reproducibility                       | Govern visual generation, preservation, bounded mutation, candidate selection, and performer control. See Parts II, IV–VII, X–XII.                                                    |
+| [**6. Musical Ontology, Representation & Composition Data Architecture**](<Musical_Ontology_Representation_and_Composition_Data_Architecture(1).md>)          | Canonical entities, graph relationships, stable IDs, exact time, provenance, schema versioning, contracts                                    | Reuse musical IDs and time semantics; add visual entities as a linked graph, not a duplicate musical model. See Parts II–V, VII–XII.                                                  |
+| [**7. Generative Intelligence, Algorithms & Decision-Making**](<Generative_Intelligence_Algorithms_and_Decision_Making(1).md>)                                | Hierarchical planning, algorithm families, candidate generation, selection, uncertainty, mutation, adaptive directors                        | Build visual planners, candidate scenes, procedural generators, state machines, and selection/evaluation systems. See Parts II–XII and XV–XVIII.                                      |
+| [**8. Perceptual Orchestration, Attention & Musical Scene Architecture**](<IDM_Perceptual_Orchestration_Attention_and_Musical_Scene_Architecture(1).md>)      | Auditory object, figure/ground, salience, attention, density, masking, scene state, spatial organisation                                     | Translate the listener-centred model into visual attention, visual grouping, density, scene depth, and cross-modal focus. See Parts II–XIV.                                           |
+| [**9. Audio Engine, Rendering, Routing & Reproducible Production**](<IDM_Audio_Engine_Rendering_Routing_and_Reproducible_Production(1).md>)                   | Real-time execution, event scheduling, clock domains, graph execution, latency, preview, render manifests, performance and recovery          | Apply the same engineering discipline to visual event scheduling, rendering, output routing, frame budgets, state snapshots, and show manifests. See Parts I–V, IX–XIV, and XVIII–XX. |
+| [**10. Creative Interaction, Composer Agency & Generative UX**](<Creative_Interaction_Composer_Agency_and_Generative_UX(1).md>)                               | Semantic controls, live mode, bounded delegation, undo/history, local editing, audition, explanation, accessibility                          | Design the visual workspace, performer controls, cue browsing, scene audition, variation browser, and safe override model. See Parts III–XVI and XVIII–XXII.                          |
 
 ## 11. Key cross-volume translation rules
 
@@ -240,32 +240,32 @@ A list of effects or a stack of layers is not a sufficient representation of a l
 
 A project should represent at least the following entities.
 
-| Entity | Meaning |
-| --- | --- |
-| `VisualBrief` | Artistic intention and constraints for a visual work or concert set |
-| `VisualIdentity` | Stable visual vocabulary: palette, materials, geometry, motion principles, textures, and references |
-| `VisualScore` | The planned visual trajectory over musical or performance time |
-| `VisualScene` | A perceptual and compositional state made from objects, layers, space, and behaviour |
-| `VisualObject` | A designed visual entity with identity and properties |
-| `VisualLayer` | A compositing or spatial grouping unit |
-| `VisualRole` | Foreground, midground, background, accent, transition, environment, or another declared role |
-| `VisualMotif` | A recognisable shape, image, gesture, transformation, or behaviour that may recur |
-| `VisualPattern` | A repeatable temporal arrangement of visual events or behaviours |
-| `VisualPhrase` | A perceptible visual unit with a beginning, continuation, interruption, and ending |
-| `VisualCue` | A planned event or state change triggered by score, audio, time, or performer input |
-| `VisualEvent` | A timed occurrence such as spawn, morph, cut, reveal, freeze, or camera change |
-| `MotionGesture` | A movement description: orbit, drift, pulse, fall, rotate, fracture, assemble, dissolve, etc. |
-| `VisualTransformation` | A bounded operation applied to a visual object, motif, scene, or material |
-| `MappingRule` | A declared relationship from a music/audio/control source to a visual parameter or action |
-| `SourceBinding` | A reference to a musical entity, audio feature, external control, or input channel |
-| `FeatureStream` | A time-varying signal or semantic stream used by mapping rules |
-| `SceneTransition` | A designed relationship between outgoing and incoming scene states |
-| `OutputSurface` | A physical or virtual display target with geometry, resolution, colour, and transform properties |
-| `OutputProfile` | A configuration for one or more surfaces and delivery interfaces |
-| `LiveOverride` | A performer action with declared scope, duration, priority, and restoration behaviour |
-| `SafetyProfile` | Constraints and screening settings for visual hazards and audience comfort |
-| `VisualSnapshot` | A saved, reproducible visual state with generator and input provenance |
-| `ShowManifest` | The full performance configuration, cues, versions, assets, surfaces, and fallback plan |
+| Entity                 | Meaning                                                                                             |
+| ---------------------- | --------------------------------------------------------------------------------------------------- |
+| `VisualBrief`          | Artistic intention and constraints for a visual work or concert set                                 |
+| `VisualIdentity`       | Stable visual vocabulary: palette, materials, geometry, motion principles, textures, and references |
+| `VisualScore`          | The planned visual trajectory over musical or performance time                                      |
+| `VisualScene`          | A perceptual and compositional state made from objects, layers, space, and behaviour                |
+| `VisualObject`         | A designed visual entity with identity and properties                                               |
+| `VisualLayer`          | A compositing or spatial grouping unit                                                              |
+| `VisualRole`           | Foreground, midground, background, accent, transition, environment, or another declared role        |
+| `VisualMotif`          | A recognisable shape, image, gesture, transformation, or behaviour that may recur                   |
+| `VisualPattern`        | A repeatable temporal arrangement of visual events or behaviours                                    |
+| `VisualPhrase`         | A perceptible visual unit with a beginning, continuation, interruption, and ending                  |
+| `VisualCue`            | A planned event or state change triggered by score, audio, time, or performer input                 |
+| `VisualEvent`          | A timed occurrence such as spawn, morph, cut, reveal, freeze, or camera change                      |
+| `MotionGesture`        | A movement description: orbit, drift, pulse, fall, rotate, fracture, assemble, dissolve, etc.       |
+| `VisualTransformation` | A bounded operation applied to a visual object, motif, scene, or material                           |
+| `MappingRule`          | A declared relationship from a music/audio/control source to a visual parameter or action           |
+| `SourceBinding`        | A reference to a musical entity, audio feature, external control, or input channel                  |
+| `FeatureStream`        | A time-varying signal or semantic stream used by mapping rules                                      |
+| `SceneTransition`      | A designed relationship between outgoing and incoming scene states                                  |
+| `OutputSurface`        | A physical or virtual display target with geometry, resolution, colour, and transform properties    |
+| `OutputProfile`        | A configuration for one or more surfaces and delivery interfaces                                    |
+| `LiveOverride`         | A performer action with declared scope, duration, priority, and restoration behaviour               |
+| `SafetyProfile`        | Constraints and screening settings for visual hazards and audience comfort                          |
+| `VisualSnapshot`       | A saved, reproducible visual state with generator and input provenance                              |
+| `ShowManifest`         | The full performance configuration, cues, versions, assets, surfaces, and fallback plan             |
 
 These entities SHOULD have stable identifiers and typed relationships. They can be stored in a graph, document database, relational schema, or hybrid model.
 
@@ -322,15 +322,15 @@ The graph allows the system to know why a visual object exists, not merely where
 
 Visual composition should operate across multiple scales just as musical composition does.
 
-| Scale | Visual decisions | Example |
-| --- | --- | --- |
-| Frame | pixel, sample, point, vertex, local shader state | one frame of a distortion field |
-| Gesture/event | spawn, flash-safe accent, rotation impulse, reveal, cut | an object appears when a motif starts |
-| Pattern | repeating motion or visual cycle | a group of points rotates through seven positions |
-| Phrase | visual gesture with direction and closure | scattered fragments gather and then disperse |
-| Section | persistent scene identity and scene-state change | a geometric field becomes an organic environment |
-| Track | visual arc, motif memory, opening, return, ending | a recurring object gradually changes its material |
-| Concert set | continuity, inter-track transition, overall visual world | motifs from earlier tracks remain as traces in later scenes |
+| Scale         | Visual decisions                                         | Example                                                     |
+| ------------- | -------------------------------------------------------- | ----------------------------------------------------------- |
+| Frame         | pixel, sample, point, vertex, local shader state         | one frame of a distortion field                             |
+| Gesture/event | spawn, flash-safe accent, rotation impulse, reveal, cut  | an object appears when a motif starts                       |
+| Pattern       | repeating motion or visual cycle                         | a group of points rotates through seven positions           |
+| Phrase        | visual gesture with direction and closure                | scattered fragments gather and then disperse                |
+| Section       | persistent scene identity and scene-state change         | a geometric field becomes an organic environment            |
+| Track         | visual arc, motif memory, opening, return, ending        | a recurring object gradually changes its material           |
+| Concert set   | continuity, inter-track transition, overall visual world | motifs from earlier tracks remain as traces in later scenes |
 
 A system limited to frame-by-frame audio response is missing most of the composition.
 
@@ -409,19 +409,19 @@ Audio analysis is useful when the music is external, improvised, or not fully re
 
 Potential features include:
 
-| Feature | What it describes | Possible visual use |
-| --- | --- | --- |
-| RMS / short-term energy | signal level over a window | scale, opacity, deformation amplitude |
-| Peak envelope | rapid amplitude excursions | transient accent or object excitation |
-| Onset strength / spectral flux | change in spectral content | spawn, fracture, particle impulse |
-| Low / mid / high band energy | energy within selected frequency ranges | separate material channels or spatial layers |
-| Spectral centroid | spectral centre of mass | spectral spread, edge detail, perceived material shift |
-| Spectral flatness | noise-like versus tonal spectrum | transition between granular and coherent textures |
-| Chroma / pitch class profile | pitch-class energy estimate | pitch-field palette or harmonic-state selection |
-| Fundamental-frequency estimate | probable pitch of a source | contour, orbit, or length relationships |
-| Stereo width / correlation | channel relationship | lateral spread or spatial density |
-| Beat and tempo estimate | inferred pulse | timing grid when no score clock exists |
-| Novelty / change score | feature-space change over time | scene transition proposal or visual variation |
+| Feature                        | What it describes                       | Possible visual use                                    |
+| ------------------------------ | --------------------------------------- | ------------------------------------------------------ |
+| RMS / short-term energy        | signal level over a window              | scale, opacity, deformation amplitude                  |
+| Peak envelope                  | rapid amplitude excursions              | transient accent or object excitation                  |
+| Onset strength / spectral flux | change in spectral content              | spawn, fracture, particle impulse                      |
+| Low / mid / high band energy   | energy within selected frequency ranges | separate material channels or spatial layers           |
+| Spectral centroid              | spectral centre of mass                 | spectral spread, edge detail, perceived material shift |
+| Spectral flatness              | noise-like versus tonal spectrum        | transition between granular and coherent textures      |
+| Chroma / pitch class profile   | pitch-class energy estimate             | pitch-field palette or harmonic-state selection        |
+| Fundamental-frequency estimate | probable pitch of a source              | contour, orbit, or length relationships                |
+| Stereo width / correlation     | channel relationship                    | lateral spread or spatial density                      |
+| Beat and tempo estimate        | inferred pulse                          | timing grid when no score clock exists                 |
+| Novelty / change score         | feature-space change over time          | scene transition proposal or visual variation          |
 
 Audio features are estimates. Their window sizes introduce latency; their values can be unstable; and multiple sources can contaminate the analysis. Every feature stream SHOULD expose its window, hop size, smoothing, normalisation, calibration, and confidence or validity state.
 
@@ -429,7 +429,7 @@ Audio features are estimates. Their window sizes introduce latency; their values
 
 A weak design maps low frequencies to scale, mid frequencies to rotation, and high frequencies to particle count, then leaves those relationships running for the entire performance. The result is technically reactive but visually monotonous.
 
-A better design uses audio features as *modulators* within a larger compositional state. A low-band pulse may affect a sculpture only while it is foregrounded. High-band activity may alter surface detail but not the global composition. A transient may trigger a visual gesture only when the current scene permits it.
+A better design uses audio features as _modulators_ within a larger compositional state. A low-band pulse may affect a sculpture only while it is foregrounded. High-band activity may alter surface detail but not the global composition. A transient may trigger a visual gesture only when the current scene permits it.
 
 ### 18.2 Normalisation and calibration
 
@@ -608,20 +608,20 @@ A feature or event selects among bounded alternatives. The candidate set, probab
 
 ## 24. Mapping musical ideas without literalism
 
-| Musical concept | Possible visual interpretation | Literal interpretation to avoid as a default |
-| --- | --- | --- |
-| Stable pulse | persistent grid, oscillation, orbit, repeated camera or shape gesture | flashing the whole screen on every kick |
-| Syncopation | displaced visual accent, interrupted geometry, off-grid motion | moving every object to each detected onset |
-| Polymeter | independent rotating loops, layered periodic systems | random motion with no stable cycle |
-| Motif | recognisable shape, gesture, contour, or transformation family | assigning one note to one fixed colour |
-| Motif variation | transform one property while preserving identity | replacing the visual whenever the notes change |
-| Breakdown | remove, isolate, enlarge, slow, or expose an existing visual object | automatically fade to black whenever audio gets quiet |
-| Return | bring back a recognisable visual object with altered state | replay the exact same clip regardless of context |
-| Noise / texture | granular fields, irregular material, particle or surface instability | adding generic static to every noisy frequency band |
-| Harmonic stasis | sustained geometry, stable colour field, slow internal mutation | freezing the entire image indefinitely |
-| Transition | visual preparation, transformation, interruption, or scene migration | a generic crossfade at every bar boundary |
+| Musical concept | Possible visual interpretation                                        | Literal interpretation to avoid as a default          |
+| --------------- | --------------------------------------------------------------------- | ----------------------------------------------------- |
+| Stable pulse    | persistent grid, oscillation, orbit, repeated camera or shape gesture | flashing the whole screen on every kick               |
+| Syncopation     | displaced visual accent, interrupted geometry, off-grid motion        | moving every object to each detected onset            |
+| Polymeter       | independent rotating loops, layered periodic systems                  | random motion with no stable cycle                    |
+| Motif           | recognisable shape, gesture, contour, or transformation family        | assigning one note to one fixed colour                |
+| Motif variation | transform one property while preserving identity                      | replacing the visual whenever the notes change        |
+| Breakdown       | remove, isolate, enlarge, slow, or expose an existing visual object   | automatically fade to black whenever audio gets quiet |
+| Return          | bring back a recognisable visual object with altered state            | replay the exact same clip regardless of context      |
+| Noise / texture | granular fields, irregular material, particle or surface instability  | adding generic static to every noisy frequency band   |
+| Harmonic stasis | sustained geometry, stable colour field, slow internal mutation       | freezing the entire image indefinitely                |
+| Transition      | visual preparation, transformation, interruption, or scene migration  | a generic crossfade at every bar boundary             |
 
-A mapping is successful when it preserves the *relationship* rather than copying the surface form.
+A mapping is successful when it preserves the _relationship_ rather than copying the surface form.
 
 ## 25. Avoid mapping conflicts
 
@@ -694,28 +694,28 @@ A motif remains recognisable if the system can change one or two properties whil
 
 Visual patterns are repeatable behaviours, not merely loops of frames.
 
-| Pattern family | Behaviour | Musical analogy |
-| --- | --- | --- |
-| Pulse field | repeated expansion, contraction, or illumination-safe emphasis | stable pulse |
-| Displaced accent | one visual impulse occurs off the main cycle | syncopation |
-| Rotating cycle | a system changes position over a periodic path | rotating/odd-length rhythm |
-| Unequal-cycle interlock | several periodic visual systems overlap | polymetric interlock |
-| Phase drift | duplicate patterns slowly move out of alignment | phase displacement |
-| Omission | a normally recurring element disappears | omission pattern |
-| Burst | short cluster of actions separated by quiet spans | irregular burst |
-| Sparse punctuation | isolated object or gesture appears in a mostly static image | sparse accent |
-| Density cloud | many small elements form a collective texture | dense percussion cloud |
-| Call and response | separate visual groups alternate gestures | rhythmic dialogue |
-| Unison/fusion | multiple objects align and behave as one | reinforcement/unison |
-| Counter-motion | one layer moves against the dominant motion | counter-accent/counterpoint |
-| Hierarchical motion | a slow parent cycle contains faster child cycles | pulse and subdivision |
-| Accumulation | objects or detail are added over time | progressive accumulation |
-| Erosion | objects, edges, or detail are removed | subtractive form |
-| Fracture and repair | coherent form breaks into pieces, then reconnects | break/edit and motif transformation |
-| Scan / traverse | a visual process moves systematically across the field | linear rhythmic traversal |
-| Memory echo | earlier positions or forms remain as traces | delay/repetition and motif memory |
-| Stutter / hold | a motion segment is repeated or frozen | ratchet / repeated fill |
-| Morphing cycle | an object passes through a recurring transformation path | transformed ostinato |
+| Pattern family          | Behaviour                                                      | Musical analogy                     |
+| ----------------------- | -------------------------------------------------------------- | ----------------------------------- |
+| Pulse field             | repeated expansion, contraction, or illumination-safe emphasis | stable pulse                        |
+| Displaced accent        | one visual impulse occurs off the main cycle                   | syncopation                         |
+| Rotating cycle          | a system changes position over a periodic path                 | rotating/odd-length rhythm          |
+| Unequal-cycle interlock | several periodic visual systems overlap                        | polymetric interlock                |
+| Phase drift             | duplicate patterns slowly move out of alignment                | phase displacement                  |
+| Omission                | a normally recurring element disappears                        | omission pattern                    |
+| Burst                   | short cluster of actions separated by quiet spans              | irregular burst                     |
+| Sparse punctuation      | isolated object or gesture appears in a mostly static image    | sparse accent                       |
+| Density cloud           | many small elements form a collective texture                  | dense percussion cloud              |
+| Call and response       | separate visual groups alternate gestures                      | rhythmic dialogue                   |
+| Unison/fusion           | multiple objects align and behave as one                       | reinforcement/unison                |
+| Counter-motion          | one layer moves against the dominant motion                    | counter-accent/counterpoint         |
+| Hierarchical motion     | a slow parent cycle contains faster child cycles               | pulse and subdivision               |
+| Accumulation            | objects or detail are added over time                          | progressive accumulation            |
+| Erosion                 | objects, edges, or detail are removed                          | subtractive form                    |
+| Fracture and repair     | coherent form breaks into pieces, then reconnects              | break/edit and motif transformation |
+| Scan / traverse         | a visual process moves systematically across the field         | linear rhythmic traversal           |
+| Memory echo             | earlier positions or forms remain as traces                    | delay/repetition and motif memory   |
+| Stutter / hold          | a motion segment is repeated or frozen                         | ratchet / repeated fill             |
+| Morphing cycle          | an object passes through a recurring transformation path       | transformed ostinato                |
 
 Do not implement every pattern family as a separate hard-coded effect. Many can be represented as reusable motion grammars and event schedules.
 
@@ -743,26 +743,26 @@ The Composition Atlas defines formal models such as progressive accumulation, su
 
 Each has a useful visual analogue:
 
-| Musical formal model | Visual formal strategy |
-| --- | --- |
-| Progressive accumulation | Add objects, visual streams, detail, or spatial depth while preserving a recognisable anchor |
-| Subtractive erosion | Remove layers, edges, texture, colour, or motion until a reduced visual identity remains |
-| Stable anchor, changing surface | Keep one object, grid, or spatial rule stable while changing its material and behaviour |
-| Repeated motif, changing rhythm | Preserve visual shape identity but alter recurrence, duration, accent, or motion timing |
-| Repeated rhythm, changing pitch world | Preserve visual timing while changing geometry, palette, material, or spatial organisation |
-| A/B contrast with transformed return | Use distinct scene families, then restore the first with a changed property |
-| Rotating-cycle form | Several visual cycles gradually re-align or diverge |
-| Fragment-to-whole | Begin with isolated visual pieces and reveal their larger structure |
-| One motif, many identities | Re-realise one visual motif as geometry, typography, particles, image, or 3D object |
-| Call-and-response form | Alternate visual groups, surfaces, or compositional regions |
-| Episodic mosaic | Use self-contained visual episodes connected by a recurring identity or transition motif |
-| False return | Bring back a familiar scene cue but with a missing, altered, or displaced element |
-| Long plateau with internal change | Maintain a stable composition while small transformations accumulate |
-| Multi-movement / suite | Give movements distinct visual worlds while preserving a set-wide identity |
-| Pulse transformation | Change the dominant motion rate, cycle, or visual subdivision |
-| Breakdown as revelation | Remove active layers and expose a hidden object or process |
-| Fixed process path | Follow an authored visual procedure, with controlled local variation |
-| Cyclic return with altered memory | Return to a prior visual motif carrying traces of previous sections |
+| Musical formal model                  | Visual formal strategy                                                                       |
+| ------------------------------------- | -------------------------------------------------------------------------------------------- |
+| Progressive accumulation              | Add objects, visual streams, detail, or spatial depth while preserving a recognisable anchor |
+| Subtractive erosion                   | Remove layers, edges, texture, colour, or motion until a reduced visual identity remains     |
+| Stable anchor, changing surface       | Keep one object, grid, or spatial rule stable while changing its material and behaviour      |
+| Repeated motif, changing rhythm       | Preserve visual shape identity but alter recurrence, duration, accent, or motion timing      |
+| Repeated rhythm, changing pitch world | Preserve visual timing while changing geometry, palette, material, or spatial organisation   |
+| A/B contrast with transformed return  | Use distinct scene families, then restore the first with a changed property                  |
+| Rotating-cycle form                   | Several visual cycles gradually re-align or diverge                                          |
+| Fragment-to-whole                     | Begin with isolated visual pieces and reveal their larger structure                          |
+| One motif, many identities            | Re-realise one visual motif as geometry, typography, particles, image, or 3D object          |
+| Call-and-response form                | Alternate visual groups, surfaces, or compositional regions                                  |
+| Episodic mosaic                       | Use self-contained visual episodes connected by a recurring identity or transition motif     |
+| False return                          | Bring back a familiar scene cue but with a missing, altered, or displaced element            |
+| Long plateau with internal change     | Maintain a stable composition while small transformations accumulate                         |
+| Multi-movement / suite                | Give movements distinct visual worlds while preserving a set-wide identity                   |
+| Pulse transformation                  | Change the dominant motion rate, cycle, or visual subdivision                                |
+| Breakdown as revelation               | Remove active layers and expose a hidden object or process                                   |
+| Fixed process path                    | Follow an authored visual procedure, with controlled local variation                         |
+| Cyclic return with altered memory     | Return to a prior visual motif carrying traces of previous sections                          |
 
 These are strategies, not presets. One musical form may support many visual forms, and a visual composition may have its own formal arc.
 
@@ -1153,7 +1153,7 @@ PREPARED -> ENTERING -> ACTIVE -> EXITING
                 ^         |          |
                 |         v          v
              RESUME <- HELD       ARCHIVED
-                          
+
 Any state -> SAFE_FALLBACK (on critical failure)
 ```
 
@@ -1212,23 +1212,23 @@ Do not automatically reset every visual system at every track boundary. Decide w
 
 The visual engine should use multiple algorithm families, each assigned to an appropriate visual problem.
 
-| Algorithm family | Suitable visual responsibilities | Common risk |
-| --- | --- | --- |
-| Rule-based systems | exact cue behaviour, deterministic scene states, safety limits | brittle if rules become an unmaintainable list |
-| Finite-state machines | scene lifecycle, transitions, performance modes | state explosion if all details are encoded as states |
-| Grammars / rewriting systems | motif families, recursive geometry, visual phrase structures | output may become formally repetitive |
-| Parametric geometry | curves, meshes, grids, repeated structures | mathematically precise but visually sterile |
-| Particle systems | fragmentation, accumulation, trails, fields | unbounded counts and generic “busy” imagery |
-| Cellular automata | local interaction, emergence, texture growth | difficult to guide at large formal scales |
-| L-systems | branching, growth, recursive structures | familiar organic patterns can become cliché |
-| Noise and flow fields | drift, turbulence, organic motion, surface deformation | too much noise removes identity and legibility |
-| Reaction-diffusion | organic pattern formation and texture | high computation and difficult visual control |
-| Feedback systems | temporal memory, trails, recursive image evolution | uncontrolled accumulation, brightness, or instability |
-| Attractors and dynamical systems | evolving trajectories and complex repeatable motion | chaotic behaviour can become unbounded or unperformable |
-| Procedural typography | text fragments, glyph fields, spatial language | poor readability if intended text is too small or fast |
-| Image analysis | derive geometry or particles from sampled imagery | dependency on source quality and preprocessing |
-| Search / evolutionary methods | explore visual candidates under a visual brief | optimisation can overfit numerical proxies |
-| Learned models | source transformation, semantic image generation, style-conditioned output | unpredictable latency, licensing, consistency, and control |
+| Algorithm family                 | Suitable visual responsibilities                                           | Common risk                                                |
+| -------------------------------- | -------------------------------------------------------------------------- | ---------------------------------------------------------- |
+| Rule-based systems               | exact cue behaviour, deterministic scene states, safety limits             | brittle if rules become an unmaintainable list             |
+| Finite-state machines            | scene lifecycle, transitions, performance modes                            | state explosion if all details are encoded as states       |
+| Grammars / rewriting systems     | motif families, recursive geometry, visual phrase structures               | output may become formally repetitive                      |
+| Parametric geometry              | curves, meshes, grids, repeated structures                                 | mathematically precise but visually sterile                |
+| Particle systems                 | fragmentation, accumulation, trails, fields                                | unbounded counts and generic “busy” imagery                |
+| Cellular automata                | local interaction, emergence, texture growth                               | difficult to guide at large formal scales                  |
+| L-systems                        | branching, growth, recursive structures                                    | familiar organic patterns can become cliché                |
+| Noise and flow fields            | drift, turbulence, organic motion, surface deformation                     | too much noise removes identity and legibility             |
+| Reaction-diffusion               | organic pattern formation and texture                                      | high computation and difficult visual control              |
+| Feedback systems                 | temporal memory, trails, recursive image evolution                         | uncontrolled accumulation, brightness, or instability      |
+| Attractors and dynamical systems | evolving trajectories and complex repeatable motion                        | chaotic behaviour can become unbounded or unperformable    |
+| Procedural typography            | text fragments, glyph fields, spatial language                             | poor readability if intended text is too small or fast     |
+| Image analysis                   | derive geometry or particles from sampled imagery                          | dependency on source quality and preprocessing             |
+| Search / evolutionary methods    | explore visual candidates under a visual brief                             | optimisation can overfit numerical proxies                 |
+| Learned models                   | source transformation, semantic image generation, style-conditioned output | unpredictable latency, licensing, consistency, and control |
 
 ## 50. Assign algorithms by responsibility
 
@@ -1319,20 +1319,20 @@ The hybrid mode is generally the most expressive target, but all modes should be
 
 Recommended semantic macros:
 
-| Control | Intended consequence | Must not secretly do |
-| --- | --- | --- |
-| Visual Density | change object count, texture, or information load within declared bounds | change every parameter randomly |
-| Motion Energy | alter motion amplitude, rate, and acceleration envelope | increase unsafe flashing or camera motion without limit |
-| Fragmentation | split, scatter, or break visual objects | discard motif identity without permission |
-| Coherence | increase grouping, alignment, or shared movement | erase all contrast |
-| Depth | alter spatial layering and camera perspective | change output geometry or projector calibration |
-| Material | move between selected texture/synthesis states | load arbitrary heavy assets during performance |
-| Palette | select or interpolate a known palette | violate safety or contrast requirements |
-| Focus | select the primary visual figure | hide protected information or the performance state |
-| Memory | increase/decrease trails or retained image history | allow unlimited feedback accumulation |
-| Variation | enable bounded alternative forms | replace committed scenes destructively |
-| Freeze / Hold | preserve a defined scene state | block the render loop or stop safety monitoring |
-| Scene Launch | request a prepared scene or cue | bypass preflight and resource checks |
+| Control        | Intended consequence                                                     | Must not secretly do                                    |
+| -------------- | ------------------------------------------------------------------------ | ------------------------------------------------------- |
+| Visual Density | change object count, texture, or information load within declared bounds | change every parameter randomly                         |
+| Motion Energy  | alter motion amplitude, rate, and acceleration envelope                  | increase unsafe flashing or camera motion without limit |
+| Fragmentation  | split, scatter, or break visual objects                                  | discard motif identity without permission               |
+| Coherence      | increase grouping, alignment, or shared movement                         | erase all contrast                                      |
+| Depth          | alter spatial layering and camera perspective                            | change output geometry or projector calibration         |
+| Material       | move between selected texture/synthesis states                           | load arbitrary heavy assets during performance          |
+| Palette        | select or interpolate a known palette                                    | violate safety or contrast requirements                 |
+| Focus          | select the primary visual figure                                         | hide protected information or the performance state     |
+| Memory         | increase/decrease trails or retained image history                       | allow unlimited feedback accumulation                   |
+| Variation      | enable bounded alternative forms                                         | replace committed scenes destructively                  |
+| Freeze / Hold  | preserve a defined scene state                                           | block the render loop or stop safety monitoring         |
+| Scene Launch   | request a prepared scene or cue                                          | bypass preflight and resource checks                    |
 
 Every macro should show its active range and affected objects or layers. Multiple macros should not create hidden coupling.
 
@@ -1486,13 +1486,13 @@ Records frame time, dropped frames, GPU and memory use, input delay, event laten
 
 The manual does not prescribe one stack. Common implementation strategies include:
 
-| Strategy | Strengths | Trade-offs |
-| --- | --- | --- |
-| Node-based real-time environment (e.g. TouchDesigner) | fast visual prototyping, dataflow, audio/MIDI/OSC integration, live output tools | application-specific project format, licensing/deployment constraints, less control over custom architecture |
-| Custom C++/GPU engine | control of timing, resource lifetime, shader pipeline, output, performance | larger engineering cost, more responsibility for editor and workflow |
-| Python orchestration + GPU renderer | rapid algorithm development, accessible tooling, clear separation between high-level control and GPU work | Python should not become the per-pixel renderer or an unbounded real-time callback path |
-| WebGPU-based renderer | modern GPU abstraction and web deployment potential | ecosystem and platform support must be validated for the deployment target; specification maturity and implementation support can change |
-| Hybrid application | use a mature visual environment for routing/output and custom modules for domain-specific generation | integration complexity, data contracts, clock synchronisation, and failure boundaries need care |
+| Strategy                                              | Strengths                                                                                                 | Trade-offs                                                                                                                               |
+| ----------------------------------------------------- | --------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Node-based real-time environment (e.g. TouchDesigner) | fast visual prototyping, dataflow, audio/MIDI/OSC integration, live output tools                          | application-specific project format, licensing/deployment constraints, less control over custom architecture                             |
+| Custom C++/GPU engine                                 | control of timing, resource lifetime, shader pipeline, output, performance                                | larger engineering cost, more responsibility for editor and workflow                                                                     |
+| Python orchestration + GPU renderer                   | rapid algorithm development, accessible tooling, clear separation between high-level control and GPU work | Python should not become the per-pixel renderer or an unbounded real-time callback path                                                  |
+| WebGPU-based renderer                                 | modern GPU abstraction and web deployment potential                                                       | ecosystem and platform support must be validated for the deployment target; specification maturity and implementation support can change |
+| Hybrid application                                    | use a mature visual environment for routing/output and custom modules for domain-specific generation      | integration complexity, data contracts, clock synchronisation, and failure boundaries need care                                          |
 
 For a Windows workstation with a discrete NVIDIA GPU, a practical prototype may use Python or a native application for orchestration and a GPU-centric renderer for high-resolution image work. If the target machine is similar to the previously discussed RTX 4060 environment, design quality tiers and resolution scaling rather than assuming every scene can run at full native resolution indefinitely.
 
@@ -1559,15 +1559,15 @@ Quality changes should preserve composition semantics. Reducing quality must not
 
 Use each protocol for the kind of data it is designed to transport.
 
-| Interface | Suitable role | Notes |
-| --- | --- | --- |
-| HDMI / DisplayPort | direct local video output | usually the simplest path to a projector or LED processor input |
-| Spout (Windows) | GPU texture sharing between local applications | useful when the visual engine feeds another VJ, streaming, or compositing application |
-| NDI | network video transport between compatible systems | useful for remote or networked video routing; test bandwidth, latency, and network reliability |
-| OSC | semantic events, parameters, cues, timing, and application control | appropriate for rich visual control messages; define namespaces and timestamp policy |
-| MIDI 1.0 / MIDI 2.0 | performance gestures, note/event triggers, macro control | useful for controller integration; not a substitute for a full visual scene graph |
-| Art-Net / sACN | lighting-fixture control via DMX-style data over Ethernet | lighting control is related to the show but is not the same as high-resolution video output |
-| LTC / timecode integrations | synchronisation with external playback and show systems | use when the performance architecture requires an external time reference |
+| Interface                   | Suitable role                                                      | Notes                                                                                          |
+| --------------------------- | ------------------------------------------------------------------ | ---------------------------------------------------------------------------------------------- |
+| HDMI / DisplayPort          | direct local video output                                          | usually the simplest path to a projector or LED processor input                                |
+| Spout (Windows)             | GPU texture sharing between local applications                     | useful when the visual engine feeds another VJ, streaming, or compositing application          |
+| NDI                         | network video transport between compatible systems                 | useful for remote or networked video routing; test bandwidth, latency, and network reliability |
+| OSC                         | semantic events, parameters, cues, timing, and application control | appropriate for rich visual control messages; define namespaces and timestamp policy           |
+| MIDI 1.0 / MIDI 2.0         | performance gestures, note/event triggers, macro control           | useful for controller integration; not a substitute for a full visual scene graph              |
+| Art-Net / sACN              | lighting-fixture control via DMX-style data over Ethernet          | lighting control is related to the show but is not the same as high-resolution video output    |
+| LTC / timecode integrations | synchronisation with external playback and show systems            | use when the performance architecture requires an external time reference                      |
 
 A project should not use lighting protocols as a replacement for full-frame video transport. Conversely, it should not use NDI or texture-sharing protocols to control individual lighting fixtures.
 
@@ -1948,7 +1948,11 @@ The following JSON examples are illustrative reference records. The Musical Onto
   "proposition": "A stable geometric world slowly breaks into independent moving fragments, then returns as a transformed object.",
   "visual_identity_id": "vid_mechanical_01",
   "relationship_to_music": "complementary_counterpoint",
-  "preferred_materials": ["line_geometry", "raster_feedback", "metallic_texture"],
+  "preferred_materials": [
+    "line_geometry",
+    "raster_feedback",
+    "metallic_texture"
+  ],
   "motion_grammar": ["rotate", "fracture", "gather", "drift"],
   "constraints": {
     "max_full_frame_flash_rate_hz": 0.0,
@@ -1970,9 +1974,21 @@ The following JSON examples are illustrative reference records. The Musical Onto
   "role": "development",
   "visual_identity_id": "vid_mechanical_01",
   "objects": [
-    {"visual_object_id": "obj_anchor_grid", "role": "foreground_anchor", "locked": true},
-    {"visual_object_id": "obj_fragment_field", "role": "midground_motion", "locked": false},
-    {"visual_object_id": "obj_feedback_trace", "role": "background_memory", "locked": false}
+    {
+      "visual_object_id": "obj_anchor_grid",
+      "role": "foreground_anchor",
+      "locked": true
+    },
+    {
+      "visual_object_id": "obj_fragment_field",
+      "role": "midground_motion",
+      "locked": false
+    },
+    {
+      "visual_object_id": "obj_feedback_trace",
+      "role": "background_memory",
+      "locked": false
+    }
   ],
   "attention_plan": {
     "primary": "obj_anchor_grid",
@@ -2554,20 +2570,20 @@ These links are starting points for implementation. They are not endorsements of
 
 Use the following as a practical reading path when implementing a visual feature.
 
-| Visual-system problem | First reference | Additional references |
-| --- | --- | --- |
-| Create a visual motif from musical material | Volume 3 — Composition Atlas, motif families and development | Volume 6 — Ontology; Volume 7 — Generative Intelligence |
-| Make visual pattern cycles mirror polymeter | Volume 3 — rhythmic pattern relationships | Volume 1 — mathematical foundations; Volume 6 — time model |
-| Design a visual material or hybrid image object | Volume 4 — Sound Design Manual, sound-object and hybrid-structure concepts | Volume 1 — production/programming; Volume 9 — rendering architecture |
-| Create scene attention and figure/ground | Volume 8 — Perceptual Orchestration | Volume 2 — listener, expectation, and perception |
-| Build a visual scene planner | Volume 7 — Generative Intelligence | Volume 5 — decision hierarchy; Volume 6 — ontology |
-| Preserve visual identity through variation | Volume 5 — mutation contracts and invariants | Volume 6 — identity/provenance; Volume 10 — history and agency |
-| Synchronise visuals with generated music | Volume 6 — time/event representation | Volume 9 — real-time scheduling and latency |
-| Build live performer controls | Volume 10 — interaction modes and semantic controls | Volume 5 — human agency; Volume 9 — real-time execution |
-| Build audio-reactive fallback | Volume 1 — audio feature analysis and programmer's guide | Volume 8 — perceptual feature analysis; Volume 9 — signal/clock execution |
-| Make a complete concert visual arc | Volume 3 — track forms and transitions | Volume 2 — long-form composition; Volume 8 — attention trajectory |
-| Build reproducible show files | Volume 9 — render manifests and production packages | Volume 6 — serialization and provenance; Volume 5 — project integrity |
-| Screen visual safety | This volume, Part XIV | W3C and Epilepsy Foundation references in Appendix C |
+| Visual-system problem                           | First reference                                                            | Additional references                                                     |
+| ----------------------------------------------- | -------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| Create a visual motif from musical material     | Volume 3 — Composition Atlas, motif families and development               | Volume 6 — Ontology; Volume 7 — Generative Intelligence                   |
+| Make visual pattern cycles mirror polymeter     | Volume 3 — rhythmic pattern relationships                                  | Volume 1 — mathematical foundations; Volume 6 — time model                |
+| Design a visual material or hybrid image object | Volume 4 — Sound Design Manual, sound-object and hybrid-structure concepts | Volume 1 — production/programming; Volume 9 — rendering architecture      |
+| Create scene attention and figure/ground        | Volume 8 — Perceptual Orchestration                                        | Volume 2 — listener, expectation, and perception                          |
+| Build a visual scene planner                    | Volume 7 — Generative Intelligence                                         | Volume 5 — decision hierarchy; Volume 6 — ontology                        |
+| Preserve visual identity through variation      | Volume 5 — mutation contracts and invariants                               | Volume 6 — identity/provenance; Volume 10 — history and agency            |
+| Synchronise visuals with generated music        | Volume 6 — time/event representation                                       | Volume 9 — real-time scheduling and latency                               |
+| Build live performer controls                   | Volume 10 — interaction modes and semantic controls                        | Volume 5 — human agency; Volume 9 — real-time execution                   |
+| Build audio-reactive fallback                   | Volume 1 — audio feature analysis and programmer's guide                   | Volume 8 — perceptual feature analysis; Volume 9 — signal/clock execution |
+| Make a complete concert visual arc              | Volume 3 — track forms and transitions                                     | Volume 2 — long-form composition; Volume 8 — attention trajectory         |
+| Build reproducible show files                   | Volume 9 — render manifests and production packages                        | Volume 6 — serialization and provenance; Volume 5 — project integrity     |
+| Screen visual safety                            | This volume, Part XIV                                                      | W3C and Epilepsy Foundation references in Appendix C                      |
 
 ---
 

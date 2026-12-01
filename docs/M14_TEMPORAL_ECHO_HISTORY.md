@@ -34,18 +34,18 @@ Example:
 }
 ```
 
-| Setting | Meaning |
-|---|---|
-| `history_seconds` | Maximum age retained in the buffer |
-| `max_samples` | Hard upper bound on stored frames (2–32) |
-| `sample_interval_seconds` | Fixed cadence for capturing history frames and time unit used by the decay curve |
-| `strength` | Total opacity budget distributed across available historical samples |
-| `decay` | Per-sample-interval decay factor (0–0.99) |
-| `offset_x`, `offset_y` | Additional normalized horizontal/vertical displacement at the oldest history age |
-| `direction_x`, `direction_y` | Direction vector; normalized by the settings loader |
-| `directional_persistence` | Normalized travel along the direction vector over the full history window |
-| `history_scale` | Stored frame scale to control memory use (0.125–1.0) |
-| `blend_mode` | Screen, Add, Lighten, Overlay or Normal |
+| Setting                      | Meaning                                                                          |
+| ---------------------------- | -------------------------------------------------------------------------------- |
+| `history_seconds`            | Maximum age retained in the buffer                                               |
+| `max_samples`                | Hard upper bound on stored frames (2–32)                                         |
+| `sample_interval_seconds`    | Fixed cadence for capturing history frames and time unit used by the decay curve |
+| `strength`                   | Total opacity budget distributed across available historical samples             |
+| `decay`                      | Per-sample-interval decay factor (0–0.99)                                        |
+| `offset_x`, `offset_y`       | Additional normalized horizontal/vertical displacement at the oldest history age |
+| `direction_x`, `direction_y` | Direction vector; normalized by the settings loader                              |
+| `directional_persistence`    | Normalized travel along the direction vector over the full history window        |
+| `history_scale`              | Stored frame scale to control memory use (0.125–1.0)                             |
+| `blend_mode`                 | Screen, Add, Lighten, Overlay or Normal                                          |
 
 The desktop scene panel exposes these controls when `TEMPORAL ECHO` is selected, including an independent enable switch. The current values are stored when committing a manual transition or routing an XM cue. Disabling the effect clears its transition-local history and stops capturing samples; it does not change ordinary compositor feedback.
 

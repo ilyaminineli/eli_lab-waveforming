@@ -9,6 +9,7 @@
 Make scene changes explicit and recoverable before adding visual transition effects.
 
 M12 introduces:
+
 - a validated VisualScene lifecycle;
 - a declarative SceneTransition contract;
 - a separate proposal and commit boundary;
@@ -29,7 +30,7 @@ PREPARED -> ENTERING -> ACTIVE -> EXITING -> ARCHIVED
                 ^         |          |
                 |         v          v
               RESUME <- HELD <-------+
-                
+
 Any state -> SAFE_FALLBACK
 ```
 
@@ -37,16 +38,16 @@ The implementation validates each transition through `VisualScene.transition_sta
 
 Current allowed transitions:
 
-| Current | Allowed next states |
-|---|---|
-| INACTIVE | PREPARED, SAFE_FALLBACK |
-| PREPARED | ENTERING, INACTIVE, SAFE_FALLBACK |
-| ENTERING | ACTIVE, PREPARED, SAFE_FALLBACK |
-| ACTIVE | HELD, EXITING, SAFE_FALLBACK |
-| HELD | ACTIVE, EXITING, ARCHIVED, SAFE_FALLBACK |
-| EXITING | ARCHIVED, HELD, ACTIVE, SAFE_FALLBACK |
-| ARCHIVED | PREPARED, SAFE_FALLBACK |
-| SAFE_FALLBACK | PREPARED, ACTIVE, INACTIVE |
+| Current       | Allowed next states                      |
+| ------------- | ---------------------------------------- |
+| INACTIVE      | PREPARED, SAFE_FALLBACK                  |
+| PREPARED      | ENTERING, INACTIVE, SAFE_FALLBACK        |
+| ENTERING      | ACTIVE, PREPARED, SAFE_FALLBACK          |
+| ACTIVE        | HELD, EXITING, SAFE_FALLBACK             |
+| HELD          | ACTIVE, EXITING, ARCHIVED, SAFE_FALLBACK |
+| EXITING       | ARCHIVED, HELD, ACTIVE, SAFE_FALLBACK    |
+| ARCHIVED      | PREPARED, SAFE_FALLBACK                  |
+| SAFE_FALLBACK | PREPARED, ACTIVE, INACTIVE               |
 
 This table is intentionally explicit. A new scene should normally be prepared and enter before becoming active. Returning to an archived scene requires preparing it again.
 
@@ -85,6 +86,7 @@ A cut keeps the outgoing weight at 1 and incoming at 0 until the exact completio
 ## 3. Proposal versus commit
 
 `SceneTransitionController.propose()` validates a candidate:
+
 - its source must be the currently active scene;
 - both scenes must be registered;
 - source and target must differ;

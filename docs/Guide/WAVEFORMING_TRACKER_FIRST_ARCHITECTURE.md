@@ -28,20 +28,20 @@ The guide's distinction between structured musical input and audio analysis is a
 
 The uploaded module is a useful first reference case:
 
-| Property | Value |
-|---|---:|
-| Tracker | MilkyTracker 1.05.01 |
-| Channels | 14 |
-| Active channels | 10 |
-| Silent channels | 4 |
-| Patterns | 17 |
-| Pattern rows | 64 |
-| Orders | 24 |
-| Instruments | 10 |
-| Initial tempo | 173 BPM |
-| Initial speed | 6 |
-| Effect-column commands | 0 |
-| Estimated duration | 133.18 seconds |
+| Property               |                Value |
+| ---------------------- | -------------------: |
+| Tracker                | MilkyTracker 1.05.01 |
+| Channels               |                   14 |
+| Active channels        |                   10 |
+| Silent channels        |                    4 |
+| Patterns               |                   17 |
+| Pattern rows           |                   64 |
+| Orders                 |                   24 |
+| Instruments            |                   10 |
+| Initial tempo          |              173 BPM |
+| Initial speed          |                    6 |
+| Effect-column commands |                    0 |
+| Estimated duration     |       133.18 seconds |
 
 The order list is:
 
@@ -53,19 +53,19 @@ At the initial tempo and speed, one tracker row lasts `speed × 2.5 / BPM`; 64 r
 
 The values below describe the uploaded file's event data, not a general assumption about what each channel should do.
 
-| Channel | Note events | Instrument/sample identity |
-|---|---:|---|
-| CH01 | 211 | Instrument 1 — `j.wav` |
-| CH02 | 768 | Instruments 6/7 — `R-8808 hh c.wav` / `R-8808 hh o.wav` |
-| CH03 | 141 | Instruments 5/6 — `13.wav` / closed hi-hat |
-| CH04 | 32 | Instrument 2 — `1 39.wav` |
-| CH05 | 56 | Instrument 3 — `43.wav` |
-| CH06 | 29 | Instruments 4/9 — `10.wav` / `R8 Reverb HClap.wav` |
-| CH07 | 187 | Instrument 8 — `R-8high q.wav` |
-| CH08 | 52 | Instruments 9/10 — reverb clap / unnamed sample |
-| CH09 | 11 | Instrument 10 — unnamed sample |
-| CH10 | 6 | Instrument 10 — unnamed sample |
-| CH11–14 | 0 | No note events in this module |
+| Channel | Note events | Instrument/sample identity                              |
+| ------- | ----------: | ------------------------------------------------------- |
+| CH01    |         211 | Instrument 1 — `j.wav`                                  |
+| CH02    |         768 | Instruments 6/7 — `R-8808 hh c.wav` / `R-8808 hh o.wav` |
+| CH03    |         141 | Instruments 5/6 — `13.wav` / closed hi-hat              |
+| CH04    |          32 | Instrument 2 — `1 39.wav`                               |
+| CH05    |          56 | Instrument 3 — `43.wav`                                 |
+| CH06    |          29 | Instruments 4/9 — `10.wav` / `R8 Reverb HClap.wav`      |
+| CH07    |         187 | Instrument 8 — `R-8high q.wav`                          |
+| CH08    |          52 | Instruments 9/10 — reverb clap / unnamed sample         |
+| CH09    |          11 | Instrument 10 — unnamed sample                          |
+| CH10    |           6 | Instrument 10 — unnamed sample                          |
+| CH11–14 |           0 | No note events in this module                           |
 
 The last four channels are not removed. They remain stable, low-salience voices so the visual arrangement preserves the XM's full 14-channel topology.
 
@@ -124,22 +124,22 @@ The current composition uses:
 
 Within the ensemble, channel identity determines a stable spatial anchor. Instrument identity chooses a geometric/material family and ink. The current tracker state controls its deformation and salience.
 
-| Tracker data | Current visual mapping |
-|---|---|
-| Channel number / voice ID | Persistent spatial identity and label |
-| Instrument and sample | Geometry family, material colour and sample annotation |
-| Note pitch | Radial/elevation displacement and shape proportion |
-| Note trigger | Attack pulse and directional gesture |
-| Held note / note age | Decaying contour and activity envelope |
-| Recent note hits | Short density/trace accent |
-| Volume column | Pulse weight and opacity |
-| Panning command | Bounded movement inside that channel's sector |
-| Arpeggio / slide / portamento | Lobe count and phase/drift |
-| Vibrato / tremolo | Contour modulation and radial echo |
-| Sample offset | Phase displacement |
-| Pattern boundary | Brief structural ring/transition accent |
-| Pattern reprise | Low-opacity return trace |
-| Channel silence | Quiet latent node; no fabricated note activity |
+| Tracker data                  | Current visual mapping                                 |
+| ----------------------------- | ------------------------------------------------------ |
+| Channel number / voice ID     | Persistent spatial identity and label                  |
+| Instrument and sample         | Geometry family, material colour and sample annotation |
+| Note pitch                    | Radial/elevation displacement and shape proportion     |
+| Note trigger                  | Attack pulse and directional gesture                   |
+| Held note / note age          | Decaying contour and activity envelope                 |
+| Recent note hits              | Short density/trace accent                             |
+| Volume column                 | Pulse weight and opacity                               |
+| Panning command               | Bounded movement inside that channel's sector          |
+| Arpeggio / slide / portamento | Lobe count and phase/drift                             |
+| Vibrato / tremolo             | Contour modulation and radial echo                     |
+| Sample offset                 | Phase displacement                                     |
+| Pattern boundary              | Brief structural ring/transition accent                |
+| Pattern reprise               | Low-opacity return trace                               |
+| Channel silence               | Quiet latent node; no fabricated note activity         |
 
 This is an initial mapping profile, not a claim that every tracker command is fully emulated. Unsupported flow-control commands remain explicitly marked as approximate timing. For `total fvckery.xm`, the effect column is empty; its visual activity therefore comes from notes, instruments, sample identities, channel density and arrangement structure.
 
@@ -173,11 +173,11 @@ The previous export path rendered every frame through the compositor at the full
 
 The current export profiles keep the delivery canvas at 1920×1440 but allow generator/compositor work at a smaller internal resolution. FFmpeg performs the final upscale during encoding.
 
-| Profile | Internal render | Pixels per frame | Relative pixel work |
-|---|---:|---:|---:|
-| PERFORMANCE | 640×480 | 307,200 | 1/9 |
-| BALANCED | 960×720 | 691,200 | 1/4 |
-| FULL | 1920×1440 | 2,764,800 | 1× |
+| Profile     | Internal render | Pixels per frame | Relative pixel work |
+| ----------- | --------------: | ---------------: | ------------------: |
+| PERFORMANCE |         640×480 |          307,200 |                 1/9 |
+| BALANCED    |         960×720 |          691,200 |                 1/4 |
+| FULL        |       1920×1440 |        2,764,800 |                  1× |
 
 For 4,000 frames, the respective internal canvases represent approximately 1.23B, 2.76B and 11.06B pixels. These are arithmetic pixel-work comparisons, **not measured wall-clock speedups**. The actual benefit depends on generator cost, layer count, GPU/CPU path and encoding.
 

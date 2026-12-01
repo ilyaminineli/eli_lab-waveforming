@@ -24,12 +24,12 @@ The contract validates scene IDs, family/phase names, finite normalized progress
 
 Renderer modes in this increment:
 
-| M12 family | M14 renderer behavior |
-| --- | --- |
-| `dissolve` | Real pixel crossfade using incoming weight |
-| `cut` | Outgoing image until completion, then incoming |
-| `morph` | Matched VisualObjects interpolate transforms/material values; supported generator paths deform point-by-point; unmatched objects/paths fade independently |
-| Assembly, erosion, mask reveal, displacement, temporal echo and other future families | Lifecycle-only hold; no fake dissolve |
+| M12 family                                                                            | M14 renderer behavior                                                                                                                                     |
+| ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `dissolve`                                                                            | Real pixel crossfade using incoming weight                                                                                                                |
+| `cut`                                                                                 | Outgoing image until completion, then incoming                                                                                                            |
+| `morph`                                                                               | Matched VisualObjects interpolate transforms/material values; supported generator paths deform point-by-point; unmatched objects/paths fade independently |
+| Assembly, erosion, mask reveal, displacement, temporal echo and other future families | Lifecycle-only hold; no fake dissolve                                                                                                                     |
 
 `blend_scene_pair_frames()` is the shared pixel-level blend function. It validates identical frame dimensions and always works in RGBA.
 
@@ -62,9 +62,9 @@ Example:
     "source_path_ids": ["orbit:0"],
     "target_path_ids": ["mobius:row:0"],
     "anchors": [
-      {"source_t": 0.0, "target_t": 0.0},
-      {"source_t": 0.35, "target_t": 0.62},
-      {"source_t": 1.0, "target_t": 1.0}
+      { "source_t": 0.0, "target_t": 0.0 },
+      { "source_t": 0.35, "target_t": 0.62 },
+      { "source_t": 1.0, "target_t": 1.0 }
     ]
   }
 ]

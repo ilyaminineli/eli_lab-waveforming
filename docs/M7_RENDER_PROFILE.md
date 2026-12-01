@@ -24,11 +24,11 @@ ordering keeps the screen material visible underneath the generated ink.
 Offline MP4 export accepts three internal render resolutions while keeping the
 output/delivery canvas fixed at 1920 × 1440:
 
-| Profile | Internal render | Pixels per frame | Relative to FULL |
-|---|---:|---:|---:|
-| PERFORMANCE | 640 × 480 | 307,200 | 1/9 |
-| BALANCED | 960 × 720 | 691,200 | 1/4 |
-| FULL | 1920 × 1440 | 2,764,800 | 1× |
+| Profile     | Internal render | Pixels per frame | Relative to FULL |
+| ----------- | --------------: | ---------------: | ---------------: |
+| PERFORMANCE |       640 × 480 |          307,200 |              1/9 |
+| BALANCED    |       960 × 720 |          691,200 |              1/4 |
+| FULL        |     1920 × 1440 |        2,764,800 |               1× |
 
 At 4,000 frames these internal canvases represent approximately 1.23B, 2.76B
 and 11.06B pixels respectively, before accounting for layers, masks, transformations,

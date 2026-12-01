@@ -35,18 +35,18 @@ Fxx speed/tempo changes are included in row-time calculation. Bxx order jumps, D
 
 ## Current score: total fvckery.xm
 
-| Property | Value |
-|---|---:|
-| Tracker | MilkyTracker 1.05.01 |
-| Channels | 14 |
-| Patterns | 17 |
-| Pattern rows | 64 |
-| Orders | 24 |
-| Instruments | 10 |
-| Initial BPM | 173 |
-| Initial speed | 6 |
-| Effect-column commands | 0 |
-| Estimated duration | 133.18 s |
+| Property               |                Value |
+| ---------------------- | -------------------: |
+| Tracker                | MilkyTracker 1.05.01 |
+| Channels               |                   14 |
+| Patterns               |                   17 |
+| Pattern rows           |                   64 |
+| Orders                 |                   24 |
+| Instruments            |                   10 |
+| Initial BPM            |                  173 |
+| Initial speed          |                    6 |
+| Effect-column commands |                    0 |
+| Estimated duration     |             133.18 s |
 
 Order sequence:
 
@@ -58,19 +58,19 @@ At 173 BPM and speed 6, one row is approximately 0.0867 seconds and a 64-row ord
 
 The active note-channel inventory in this uploaded file is:
 
-| Channel | Note events | Predominant sample/instrument identity |
-|---|---:|---|
-| CH01 | 211 | Instrument 1 — `j.wav` |
-| CH02 | 768 | Instruments 6/7 — `R-8808 hh c.wav` / `R-8808 hh o.wav` |
-| CH03 | 141 | Instruments 5/6 — `13.wav` / closed hi-hat |
-| CH04 | 32 | Instrument 2 — `1 39.wav` |
-| CH05 | 56 | Instrument 3 — `43.wav` |
-| CH06 | 29 | Instruments 4/9 — `10.wav` / `R8 Reverb HClap.wav` |
-| CH07 | 187 | Instrument 8 — `R-8high q.wav` |
-| CH08 | 52 | Instruments 9/10 — reverb clap / unnamed sample |
-| CH09 | 11 | Instrument 10 — unnamed sample |
-| CH10 | 6 | Instrument 10 — unnamed sample |
-| CH11–14 | 0 | No note events in this module |
+| Channel | Note events | Predominant sample/instrument identity                  |
+| ------- | ----------: | ------------------------------------------------------- |
+| CH01    |         211 | Instrument 1 — `j.wav`                                  |
+| CH02    |         768 | Instruments 6/7 — `R-8808 hh c.wav` / `R-8808 hh o.wav` |
+| CH03    |         141 | Instruments 5/6 — `13.wav` / closed hi-hat              |
+| CH04    |          32 | Instrument 2 — `1 39.wav`                               |
+| CH05    |          56 | Instrument 3 — `43.wav`                                 |
+| CH06    |          29 | Instruments 4/9 — `10.wav` / `R8 Reverb HClap.wav`      |
+| CH07    |         187 | Instrument 8 — `R-8high q.wav`                          |
+| CH08    |          52 | Instruments 9/10 — reverb clap / unnamed sample         |
+| CH09    |          11 | Instrument 10 — unnamed sample                          |
+| CH10    |           6 | Instrument 10 — unnamed sample                          |
+| CH11–14 |           0 | No note events in this module                           |
 
 The four silent channels remain part of the 14-channel score. They are preserved as low-salience latent voices, not removed or assigned invented activity.
 
@@ -103,22 +103,22 @@ The ensemble renders all channels inside one compositional instrument, rather th
 
 Current mappings:
 
-| Tracker information | Visual response |
-|---|---|
-| Channel number / voice ID | Stable spatial anchor and label |
-| Instrument/sample | Geometry family, ink identity and annotation |
-| Note pitch | Shape proportion and spatial elevation |
-| Note trigger | Attack pulse and directional gesture |
-| Held note / note age | Decaying contour/activity envelope |
-| Recent note hits | Short trace-density accent |
-| Volume column | Attack weight and opacity |
-| Panning command | Bounded local channel displacement |
-| Arpeggio / portamento / slides | Lobe count and phase/drift |
-| Vibrato / tremolo | Contour modulation and echo |
-| Sample offset | Phase displacement |
-| Pattern boundary | Brief transition accent |
-| Pattern reprise | Low-opacity return trace |
-| Silent channel | Quiet latent node; no fabricated note activity |
+| Tracker information            | Visual response                                |
+| ------------------------------ | ---------------------------------------------- |
+| Channel number / voice ID      | Stable spatial anchor and label                |
+| Instrument/sample              | Geometry family, ink identity and annotation   |
+| Note pitch                     | Shape proportion and spatial elevation         |
+| Note trigger                   | Attack pulse and directional gesture           |
+| Held note / note age           | Decaying contour/activity envelope             |
+| Recent note hits               | Short trace-density accent                     |
+| Volume column                  | Attack weight and opacity                      |
+| Panning command                | Bounded local channel displacement             |
+| Arpeggio / portamento / slides | Lobe count and phase/drift                     |
+| Vibrato / tremolo              | Contour modulation and echo                    |
+| Sample offset                  | Phase displacement                             |
+| Pattern boundary               | Brief transition accent                        |
+| Pattern reprise                | Low-opacity return trace                       |
+| Silent channel                 | Quiet latent node; no fabricated note activity |
 
 The above is the current visual mapping, not a promise of complete tracker-effect emulation. The uploaded file has zero effect-column commands; its actual visuals are driven by note density, sample/instrument identity, channel recurrence and arrangement.
 
